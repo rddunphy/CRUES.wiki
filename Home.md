@@ -23,3 +23,6 @@ Tutorial Used: https://www.thepolyglotdeveloper.com/2017/02/connect-raspberry-pi
 To add the catkin workspace to the path, the setup script needs to be sourced on startup. This is done by adding the following line to the end of `~/.profile`:
 
 `source ~/ros_catkin_ws/devel/setup.bash`
+
+To start ROS:
+`roscore`
