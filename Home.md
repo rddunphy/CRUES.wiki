@@ -2,10 +2,15 @@ Welcome to the CRUES wiki!
 
 # Raspberry Pi issues
 
+## Raspberry Pi login
+
+Username `pi`, password `dapamaka`.
+
 ## Connect to Pi with USB/TTL cable
 
 `sudo apt install screen`
-`sudo screen /dev/ttlUSB0 115200`
+`sudo screen /dev/ttyUSB0 115200`
+Hit enter to reach login.
 
 Creating the network on the laptop: https://help.ubuntu.com/community/WifiDocs/Adhoc
 
