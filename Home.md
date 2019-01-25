@@ -26,3 +26,11 @@ To add the catkin workspace to the path, the setup script needs to be sourced on
 
 To start ROS:
 `roscore`
+
+# Software dev
+
+Software is divided into `crues_pi` code with GPIO functionality and processing, and ROS wrappers which handle communication between scripts.
+
+To install `crues_pi`, copy the `setup.py` and the `crues` directory to `~/crues_pi` on the Raspberry Pi, and run `pip install -e .`. After this, changes can be made by copying files within the `crues` directory.
+
+
