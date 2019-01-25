@@ -33,4 +33,6 @@ Software is divided into `crues_pi` code with GPIO functionality and processing,
 
 To install `crues_pi`, copy the `setup.py` and the `crues` directory to `~/crues_pi` on the Raspberry Pi, and run `pip install -e .`. After this, changes can be made by copying files within the `crues` directory.
 
+Files can be copied with `scp path/to/file pi@blinky:path/to/destination`. Add `-r` to copy directories.
+
 
