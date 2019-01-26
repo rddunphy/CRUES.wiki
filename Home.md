@@ -27,6 +27,10 @@ To add the catkin workspace to the path, the setup script needs to be sourced on
 To start ROS:
 `roscore`
 
+## Resources
+
+[Raspberry Pi Zero pinout](https://pinout.xyz)
+
 # Software dev
 
 Software is divided into `crues_pi` code with GPIO functionality and processing, and ROS wrappers which handle communication between scripts.
