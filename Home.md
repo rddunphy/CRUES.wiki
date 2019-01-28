@@ -39,6 +39,10 @@ Hit enter to reach login.
 
 ## ROS setup
 
+ROS installation takes several hours as parts of it need to be built from source. If possible, use existing `.img` file.
+
+`dd if=path/to/img of=/dev/SDCARD bs=4M status=progress`
+
 To add the catkin workspace to the path, the setup script needs to be sourced on startup. This is done by adding the following line to the end of `~/.profile`:
 
 `source ~/ros_catkin_ws/devel/setup.bash`
