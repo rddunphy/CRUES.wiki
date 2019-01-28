@@ -12,6 +12,7 @@ Username `pi`, password `dapamaka`.
 Connect to the same WiFi network as the Pi. For the ad-hoc network, use SSID="MYNETWORK".
 
 [Creating an ad-hoc network on the laptop](https://help.ubuntu.com/community/WifiDocs/Adhoc)
+
 [Tutorial used](https://www.thepolyglotdeveloper.com/2017/02/connect-raspberry-pi-pi-zero-usb-ttl-serial-cable/)
 
 Then run in console:
