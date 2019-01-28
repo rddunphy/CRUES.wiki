@@ -24,8 +24,9 @@ To add the catkin workspace to the path, the setup script needs to be sourced on
 
 `source ~/ros_catkin_ws/devel/setup.bash`
 
-To start ROS:
-`roscore`
+Roslaunch file that specifies which nodes to run lives in `robot/robot.launch`. To run the nodes:
+
+`roslaunch robot robot.launch`
 
 ## Resources
 
