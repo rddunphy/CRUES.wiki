@@ -6,7 +6,28 @@ Welcome to the CRUES wiki!
 
 Username `pi`, password `dapamaka`.
 
+
+## Connect to Pi via SSH
+
+Connect to the same WiFi network as the Pi. For the ad-hoc network, use SSID="MYNETWORK".
+
+[Creating an ad-hoc network on the laptop](https://help.ubuntu.com/community/WifiDocs/Adhoc)
+[Tutorial used](https://www.thepolyglotdeveloper.com/2017/02/connect-raspberry-pi-pi-zero-usb-ttl-serial-cable/)
+
+Then run in console:
+
+`ssh pi@192.168.1.3` for blinky, substitute last digit with 4 or 5 for other Pis.
+
+Files can be copied with:
+
+`scp path/to/file pi@blinky:path/to/destination` 
+
+Add `-r` to copy directories.
+
+
 ## Connect to Pi with USB/TTL cable
+
+This is a backup option for when connecting via SSH isn't possible, e.g. because the networks aren't configured correctly.
 
 `sudo apt install screen`
 
@@ -14,9 +35,6 @@ Username `pi`, password `dapamaka`.
 
 Hit enter to reach login.
 
-Creating the network on the laptop: https://help.ubuntu.com/community/WifiDocs/Adhoc
-
-Tutorial Used: https://www.thepolyglotdeveloper.com/2017/02/connect-raspberry-pi-pi-zero-usb-ttl-serial-cable/
 
 ## ROS setup
 
@@ -28,16 +46,21 @@ Roslaunch file that specifies which nodes to run lives in `robot/robot.launch`. 
 
 `roslaunch robot robot.launch`
 
+
 ## Resources
 
 [Raspberry Pi Zero pinout](https://pinout.xyz)
 
+
 # Software dev
+
+## Installation
 
 Software is divided into `crues_pi` code with GPIO functionality and processing, and ROS wrappers which handle communication between scripts.
 
-To install `crues_pi`, copy the `setup.py` and the `crues` directory to `~/crues_pi` on the Raspberry Pi, and run `pip install -e .`. After this, changes can be made by copying files within the `crues` directory.
-
-Files can be copied with `scp path/to/file pi@blinky:path/to/destination`. Add `-r` to copy directories.
+To install the `crues` Python library, copy the `setup.py` and the `crues` directory to `~/crues_pi` on the Raspberry Pi, and run `pip install -e .`.
 
 
+## Deploying updates
+
+The `deploy.sh` script should copy any updated files to the Raspberry Pi, including changes in the `crues` library and changes to the ROS packages in `ros_pkgs`. Add IP address of target device as argument.
