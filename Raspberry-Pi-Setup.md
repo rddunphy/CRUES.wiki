@@ -56,6 +56,22 @@ To create a backup image of an SD card:
 `dd if=/dev/SDCARD of=path/to/image.img bs=4M status=progress`
 
 
+# Command line tools
+
+Overview of some useful Unix command line tools.
+
+## Tmux
+
+Tmux is the terminal multiplexer, which allows using multiple terminals within a single console window. To enter a Tmux session, run `tmux`. Navigating around Tmux is done using `Ctrl b` followed by another keystroke. Useful keyboard shortcuts:
+
+* To split a pane horizontally: `Ctrl b` `%`
+* To split a pane vertically: `Ctrl b` `"`
+* To switch between open panes: `Ctrl b` followed by an arrow key
+* To exit (detach) Tmux: `Ctrl b` `d`
+
+[Cheat sheet](https://tmuxcheatsheet.com) with more keyboard shortcuts.
+
+
 # Resources
 
 * [Raspberry Pi Zero pinout](https://pinout.xyz)
