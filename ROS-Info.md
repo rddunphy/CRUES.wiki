@@ -2,7 +2,7 @@ This page contains general information on setting up and using ROS for the proje
 
 # ROS installation and setup
 
-ROS installation takes several hours as parts of it need to be built from source. If possible, use existing `.img` file as described [here](Raspberry Pi Setup#OS).
+ROS installation takes several hours as parts of it need to be built from source. If possible, use existing `.img` file as described [[here|Raspberry-Pi-Setup#os]].
 
 To add the catkin workspace to the path, the setup script needs to be sourced on startup. This is done by adding the following line to the end of `~/.profile`:
 
