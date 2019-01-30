@@ -1,5 +1,7 @@
-# Connecting to Rasberry Pis
+This page contains information on setting up Raspberry Pi software and connecting to the Pis.
 
+
+# Connecting to Rasberry Pis
 
 ## Login details
 
@@ -54,6 +56,18 @@ Replace `SDCARD` by the device name, which can be found by comparing the content
 To create a backup image of an SD card: 
 
 `dd if=/dev/SDCARD of=path/to/image.img bs=4M status=progress`
+
+
+# Hostnames
+
+Each robot should have a unique hostname for identification over the network. The hostname can be set by editing the following files:
+
+`/etc/hostname`
+`/etc/hosts`
+
+More details [here](https://thepihut.com/blogs/raspberry-pi-tutorials/19668676-renaming-your-raspberry-pi-the-hostname).
+
+Hostnames are currently `blinky`, `inky`, and `clyde`.
 
 
 # Command line tools
