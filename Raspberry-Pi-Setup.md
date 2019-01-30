@@ -1,0 +1,60 @@
+# Connecting to Rasberry Pis
+
+
+## Login details
+
+Username `pi`, password `dapamaka`.
+
+
+## Connect to Pi via SSH
+
+Connect to the same WiFi network as the Pi. For the ad-hoc network, use SSID="MYNETWORK".
+
+[Creating an ad-hoc network on the laptop](https://help.ubuntu.com/community/WifiDocs/Adhoc)
+
+[Tutorial used](https://www.thepolyglotdeveloper.com/2017/02/connect-raspberry-pi-pi-zero-usb-ttl-serial-cable/)
+
+Then run in console:
+
+`ssh pi@192.168.1.3` for blinky, substitute last digit with 4 or 5 for other Pis.
+
+Files can be copied with:
+
+`scp path/to/file pi@blinky:path/to/destination` 
+
+Add `-r` to copy directories.
+
+
+## Connect using WiFi hotspot
+
+RPis are configured to automatically connect to WiFi network named `CruesNet` with password `dapamaka`, so if there's a problem with the WANET, you can create a hotspot with those details. Then SSH as usual. (Check hotspot for the allocated IP address.)
+
+
+## Connect to Pi with USB/TTL cable
+
+This is a backup option for when connecting via SSH isn't possible, e.g. because the networks aren't configured correctly.
+
+`sudo apt install screen`
+
+`sudo screen /dev/ttyUSB0 115200`
+
+Hit enter to reach login.
+
+
+# OS
+
+RPis are running on Raspbian Stretch Lite. A disk image with Raspbian and ROS preinstalled is available and can be flashed onto an SD card using the following command:
+
+`dd if=path/to/image.img of=/dev/SDCARD bs=4M status=progress`
+
+Replace `SDCARD` by the device name, which can be found by comparing the contents of `/dev/` before and after inserting the card. May require `sudo`. `bs=4M` sets the block size, which should speed up the process, but the command will still take around 10 minutes to run. CAREFUL with these commands, as `dd` can easily overwrite your hard drive if you enter the wrong paths.
+
+To create a backup image of an SD card: 
+
+`dd if=/dev/SDCARD of=path/to/image.img bs=4M status=progress`
+
+
+# Resources
+
+* [Raspberry Pi Zero pinout](https://pinout.xyz)
+* [Raspbian download](https://www.raspberrypi.org/downloads/raspbian/)
