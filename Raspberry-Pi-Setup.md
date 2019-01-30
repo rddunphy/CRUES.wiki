@@ -32,13 +32,15 @@ RPis are configured to automatically connect to WiFi network named `CruesNet` wi
 
 ## Connect to Pi with USB/TTL cable
 
-This is a backup option for when connecting via SSH isn't possible, e.g. because the networks aren't configured correctly.
-
-`sudo apt install screen`
+This is a backup option for when connecting via SSH isn't possible, e.g. because the networks aren't configured correctly. Connect red, black, white, and green jumper wires to pins 2, 6, 8, and 10 respectively, then plug USB into the PC. Then run:
 
 `sudo screen /dev/ttyUSB0 115200`
 
-Hit enter to reach login.
+(Depending on your PC, device name may not be `ttyUSB0`, however.) If screen is not installed yet:
+
+`sudo apt install screen`
+
+Finally, hit enter to reach login.
 
 
 # OS
