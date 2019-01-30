@@ -1,0 +1,1 @@
+This page will contain information on hardware configuration for sensors such as wiring and physical layout.
