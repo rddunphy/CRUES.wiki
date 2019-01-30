@@ -24,7 +24,7 @@ To manually run individual nodes nodes, first run:
 
 `roscore`
 
-Then, in a new [Tmux](Raspberry Pi Setup#Tmux) pane:
+Then, in a new [[Tmux|Raspberry-Pi-Setup#tmux]] pane:
 
 `rosrun package-name node-name`
 
