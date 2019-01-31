@@ -1,8 +1,15 @@
 # Installation
 
-Software is divided into `crues_pi` code with GPIO functionality and processing, and ROS wrappers which handle communication between scripts.
+The software is divided into the `crues` python library with GPIO functionality and processing, and ROS packages which create the nodes and handle communication between nodes. These are essentially wrappers around functionality from the `crues` library.
 
-To install the `crues` Python library, copy the `setup.py` and the `crues` directory to `~/crues_pi` on the Raspberry Pi, and run `pip install -e .`.
+To install the `crues` Python library, copy the `setup.py` and the `crues` directory to `~/crues_pi` on the Raspberry Pi (e.g. by running `deploy.sh`), cd into `~/crues_pi`, and run `pip install -e .`. Changes will then be applied automatically, so this only needs to be done once.
+
+
+## Dependencies
+
+The `crues` library requires `RPi.GPIO` (`pip install RPi.GPIO`) for interacting with the Raspberry Pi's GPIO pins.
+
+The ROS packages require `rospy` and `std_msgs`, which should come installed with ROS.
 
 
 # Deploying updates
