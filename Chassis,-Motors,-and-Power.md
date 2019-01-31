@@ -1,0 +1,1 @@
+This page is for covering hardware issues related to the Pololu Romi chassis, motors, and motor driver and power distribution board.
