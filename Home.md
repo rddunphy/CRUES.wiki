@@ -3,7 +3,7 @@ Welcome to the CRUES wiki!
 Software pages:
 * [[Raspberry Pi Setup]]
 * [[ROS Info]]
-* [[Software Organisation]]
+* [[CRUES Software]]
 * [[Inter‐robot Communication]]
 
 Hardware pages:
