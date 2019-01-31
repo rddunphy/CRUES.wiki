@@ -7,3 +7,5 @@ Software pages:
 
 Hardware pages:
 * [[Sensors]]
+* [[Chassis, Motors, and Power]]
+* [[Maze]]
