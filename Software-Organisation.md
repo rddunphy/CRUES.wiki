@@ -14,16 +14,29 @@ The ROS packages require `rospy` and `std_msgs`, which should come installed wit
 
 # Deploying updates
 
-The `deploy.sh` script should copy any updated files to the Raspberry Pi, including changes in the `crues` library and changes to the ROS packages in `ros_pkgs`. Add IP address of target device as argument. You may need to install sshpass first with `apt install sshpass`.
+The `deploy.sh` script should copy any modified files to the Raspberry Pi, including changes in the `crues` library and changes to the ROS packages in `ros_pkgs`. The script takes the IP address of the target device as an argument. You may need to install sshpass first with `sudo apt install sshpass`.
 
 
-# ROS nodes, topics and messages
+# ROS packages
 
 Overview of ROS nodes and topics used as well as custom message types.
 
+
+## Package structure
+
+The following ROS packages are created in the catkin workspace:
+
+* `robot`: This is an empty package used to launch the nodes contained in the other packages.
+* `crues_sensors`: Hardware interface nodes for sensors.
+* `crues_actuators`: Hardware interface nodes for motors and LEDs.
+* `crues_comms`: Communication nodes.
+* `crues_control`: Sensor fusion, SLAM, and control nodes.
+* `crues_ai`: High-level AI nodes for path-planning and problem-solving.
+
+
 ## Motors
 
-ROS topic for motor control is `/motor_control`. This should contain messages of type `motor_control/MotorControl`.
+ROS topic for motor control is `/motor_control`. This should contain messages of type `crues_actuators/MotorControl`.
 
 MotorControl message type has three fields:
 
@@ -44,4 +57,4 @@ To manually set the speed of the motors to go forward at 50% duty cycle, run:
 
 ## Ultrasonic
 
-Ultrasonic node publishes on topics `/uc_range`, `/ul_range`, and `/ur_range`. Range is published as an integer, representing the range in millimetres from the sensor. (At some point we will need to offset this by the distance from the sensor to the edge of the robot.)
+Ultrasonic node publishes on topics `/uc_range`, `/ul_range`, and `/ur_range`. Range is published as an integer (Int32 message type), representing the range in millimetres from the sensor. (At some point we will need to offset this by the distance from the sensor to the edge of the robot.)
