@@ -63,11 +63,12 @@ To create a backup image of an SD card:
 Each robot should have a unique hostname for identification over the network. The hostname can be set by editing the following files:
 
 `/etc/hostname`
+
 `/etc/hosts`
 
 More details [here](https://thepihut.com/blogs/raspberry-pi-tutorials/19668676-renaming-your-raspberry-pi-the-hostname).
 
-Hostnames are currently `blinky`, `inky`, and `clyde`.
+Hostnames are currently `blinky` (red), `inky` (blue), and `clyde` (yellow).
 
 
 # Command line tools
