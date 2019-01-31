@@ -83,7 +83,7 @@ Tmux is the terminal multiplexer, which allows using multiple terminals within a
 * To switch between open panes: `Ctrl b` followed by an arrow key
 * To exit (detach) Tmux: `Ctrl b` `d`
 
-[Cheat sheet](https://tmuxcheatsheet.com) with more keyboard shortcuts.
+[Cheat sheet](https://gist.github.com/MohamedAlaa/2961058) with more keyboard shortcuts.
 
 
 # Resources
