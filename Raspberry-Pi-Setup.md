@@ -18,7 +18,7 @@ Connect to the same WiFi network as the Pi. For the ad-hoc network, use SSID="MY
 
 Then run in console:
 
-`ssh pi@192.168.1.3` for blinky, substitute last digit with 4 or 5 for other Pis.
+`ssh pi@192.168.1.3` for blinky, substitute last digit with 2 for inky, 4 for clyde. (1 for andrew's laptop on WANET, 5 for David's laptop on WANET).
 
 Files can be copied with:
 
