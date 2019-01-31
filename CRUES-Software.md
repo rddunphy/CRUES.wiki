@@ -58,3 +58,10 @@ To manually set the speed of the motors to go forward at 50% duty cycle, run:
 ## Ultrasonic
 
 Ultrasonic node publishes on topics `/uc_range`, `/ul_range`, and `/ur_range`. Range is published as an integer (Int32 message type), representing the range in millimetres from the sensor. (At some point we will need to offset this by the distance from the sensor to the edge of the robot.)
+
+
+# Third-party libraries
+
+## RPi.GPIO
+
+Used to interface with Raspberry Pi GPIO. Documentation can be found [here](https://sourceforge.net/p/raspberry-gpio-python/wiki/BasicUsage/). After using pins, we need to call `GPIO.cleanup()` as described [here](http://raspi.tv/2013/rpi-gpio-basics-3-how-to-exit-gpio-programs-cleanly-avoid-warnings-and-protect-your-pi).
