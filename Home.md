@@ -10,3 +10,7 @@ Hardware pages:
 * [[Sensors]]
 * [[Chassis, Motors, and Power]]
 * [[Maze]]
+
+General:
+* [[Troubleshooting]]
+* [[Resources]]
