@@ -3,7 +3,7 @@ This page contains information on hardware configuration for sensors such as wir
 
 # Ultrasonic
 
-The CRUES robots use three HC-SR04 ultrasonic range sensors each. A tutorial for using this sensor can be found [here](https://tutorials-raspberrypi.com/raspberry-pi-ultrasonic-sensor-hc-sr04/). A very basic datasheet can be found [here](https://www.mouser.com/ds/2/813/HCSR04-1022824.pdf).
+The CRUES robots use three HC-SR04 ultrasonic range sensors each. A tutorial for using this sensor can be found [here](https://tutorials-raspberrypi.com/raspberry-pi-ultrasonic-sensor-hc-sr04/). A very basic datasheet can be found [here](https://www.mouser.com/ds/2/813/HCSR04-1022824.pdf), but [this one](https://www.electroschematics.com/wp-content/uploads/2013/07/HC-SR04-datasheet-version-2.pdf) is slightly better.
 
 
 ## Pins
