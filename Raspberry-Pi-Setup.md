@@ -85,9 +85,3 @@ Tmux is the terminal multiplexer, which allows using multiple terminals within a
 * To exit (detach) Tmux: `Ctrl b` `d`
 
 [Cheat sheet](https://gist.github.com/MohamedAlaa/2961058) with more keyboard shortcuts.
-
-
-# Resources
-
-* [Raspberry Pi Zero pinout](https://pinout.xyz)
-* [Raspbian download](https://www.raspberrypi.org/downloads/raspbian/)
