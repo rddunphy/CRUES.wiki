@@ -22,3 +22,8 @@ The sensors have a minimum range of 2cm (confirmed by testing in the lab). There
 The sensors cover a measuring angle of 15°. Sensors should be spaced at angles of around 30°.
 
 The nominal maximum range is 4m, but this can vary depending on the size and material of the sensed object. Within the maze, this is unlikely to be an issue. However, if the sensor returns a range of around 4m, it is possible the actual distance is more than this.
+
+
+## Timing and synchronisation
+
+The datasheet recommends a cycle period of at least 50 ms. With three sensors synchronised, that means a cycle of 150 ms, or a maximum rate of 6.7 Hz. If three robots are synchronised, a maximum rate of 2 Hz is probably realistic.
