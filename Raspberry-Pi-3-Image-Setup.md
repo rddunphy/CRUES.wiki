@@ -5,7 +5,7 @@ Instructions for creating and setting up the Lubuntu/ROS image for the Raspberry
 
 If the `blinky` image is available, it can be deployed to an SD card by running `sudo dd if=path/to/blinky.img of=/dev/SDCARD bs=4M status=progress`. Careful with this command, as `dd` can overwrite your hard drive if the wrong file paths are specified. Change `SDCARD` to the name of the SD card drive, which can be found by running `lsblk`.
 
-(If the image is compressed, run `ungz blinky.image.gz` first.)
+(If the image is compressed, run `ungz blinky.img.gz` first.)
 
 The existing image is for a 32GB SD card.
 
