@@ -11,7 +11,7 @@ The existing image is for a 32GB SD card.
 
 Change the hostname to the name of the robot in `/etc/hostname` and `/etc/hosts`.
 
-Change the IP address to the address corresponding to the hostname in `/etc/network/interfaces`.
+Change the IP address to the address corresponding to the hostname in `/etc/network/interfaces`. (See table in [[Inter‐robot Communication]].)
 
 
 # Creating the image
