@@ -5,6 +5,8 @@ Instructions for creating and setting up the Lubuntu/ROS image for the Raspberry
 
 If the `blinky` image is available, it can be deployed to an SD card by running `sudo dd if=path/to/blinky.img of=/dev/SDCARD bs=4M status=progress`. Careful with this command, as `dd` can overwrite your hard drive if the wrong file paths are specified. Change `SDCARD` to the name of the SD card drive, which can be found by running `lsblk`.
 
+The existing image is for a 32GB SD card.
+
 Change the hostname to the name of the robot in `/etc/hostname` and `/etc/hosts`.
 
 Change the IP address to the address corresponding to the hostname in `/etc/network/interfaces`.
@@ -17,7 +19,7 @@ This section describes how the `blinky` image was created, which may need to be 
 
 ## Source image
 
-The base image is a Lubuntu installation from Ubiquity Robots ([download here](https://downloads.ubiquityrobotics.com/pi.html)), which has ROS preinstalled. The image used is `2019-02-10-ubiquity-xenial-lxde.img`. Download the source image, then copy it to the SD card using `sudo dd if=path/to/2019-02-10-ubiquity-xenial-lxde.img of=/dev/SDCARD bs=4M status=progress`.
+The base image is a Lubuntu installation from Ubiquity Robots ([download here](https://downloads.ubiquityrobotics.com/pi.html)), which has ROS preinstalled. The image used is `2019-02-10-ubiquity-xenial-lxde.img`. Download the source image, then copy it to the SD card using `sudo dd if=path/to/2019-02-10-ubiquity-xenial-lxde.img of=/dev/SDCARD bs=4M status=progress`. The image will resize to fill the SD card on the first boot.
 
 
 ## CRUES configuration
@@ -26,7 +28,7 @@ The base image is a Lubuntu installation from Ubiquity Robots ([download here](h
 
 Run `sudo systemctl disable magni-base` to disable Ubiquity startup scripts.
 
-Disable the desktop environment by running `sudo systemctl disable lightdm.service`. This will make the Pi boot to a console instead of the LXDE desktop environment. To start desktop environment at a later time, run `systemctl start lightdm.service`.
+Disable the desktop environment by running `sudo systemctl disable lightdm.service`. This will make the Pi boot to a console instead of the LXDE desktop environment. To start the desktop environment at a later time, run `systemctl start lightdm.service`.
 
 ### Change user name
 
