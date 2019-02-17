@@ -21,7 +21,7 @@ This section describes how the `blinky` image was created, which may need to be 
 
 ## Source image
 
-The base image is a Lubuntu installation from Ubiquity Robots ([download here](https://downloads.ubiquityrobotics.com/pi.html)), which has ROS preinstalled. The image used is `2019-02-10-ubiquity-xenial-lxde.img`. Download the source image, then copy it to the SD card using `sudo dd if=path/to/2019-02-10-ubiquity-xenial-lxde.img of=/dev/SDCARD bs=4M status=progress`. The image will resize to fill the SD card on the first boot.
+The base image is a Lubuntu installation from Ubiquity Robots ([download here](https://downloads.ubiquityrobotics.com/pi.html)), which has ROS Kinetic preinstalled. The image used is `2019-02-10-ubiquity-xenial-lxde.img`. Download the source image, then copy it to the SD card using `sudo dd if=path/to/2019-02-10-ubiquity-xenial-lxde.img of=/dev/SDCARD bs=4M status=progress`. The image will resize to fill the SD card on the first boot.
 
 
 ## CRUES configuration
@@ -46,7 +46,7 @@ sudo usermod -c "CRUES" crues
 
 Then delete the temporary user. Finally, change all references to `/home/ubuntu/` to `/home/crues/` (e.g. using `rpl`), including in `~/.bashrc`.
 
-Change password for `crues` to `dapamaka` by running `passwd`.
+Change password for `crues` to `dapamaka` by running `passwd`. (Default password is `ubuntu`.)
 
 ### Hostname and network configuration
 
