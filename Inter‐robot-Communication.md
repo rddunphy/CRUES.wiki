@@ -7,3 +7,6 @@ IP addresses are currently hard-coded:
 | clyde    | yellow | 192.168.1.4 |
 
 Communication is over WANET and will use the Python `socket` library.
+
+The command for sending messages between robots would be:
+rostopic pub send message crues comms/comms '{destination: blinky, data: hello}'
