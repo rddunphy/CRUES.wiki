@@ -31,6 +31,9 @@ Add `-r` to copy directories.
 
 RPis are configured to automatically connect to WiFi network named `CruesNet` with password `dapamaka`, so if there's a problem with the WANET, you can create a hotspot with those details. Then SSH as usual. (Check hotspot for the allocated IP address.)
 
+## Re-enable Network Manager
+
+To re-enable the network manager, open <code>sudo nano /etc/NetworkManager/NetworkManager.conf</code> and change the managed line to true. Save and then run <code>sudo service network-manager restart</code> to re-enable the network manager.
 
 ## Connect to Pi with USB/TTL cable
 
