@@ -26,4 +26,4 @@ The nominal maximum range is 4m, but this can vary depending on the size and mat
 
 ## Timing and synchronisation
 
-The datasheet recommends a cycle period of at least 50 ms. With three sensors synchronised, that means a cycle of 150 ms, or a maximum rate of 6.7 Hz. If three robots are synchronised, a maximum rate of 2 Hz is probably realistic.
+The datasheet recommends a cycle period of at least 50 ms. With three sensors synchronised, that means a cycle of 150 ms, or a maximum rate of 6.7 Hz. If three robots are synchronised, a maximum rate of 2 Hz is probably realistic. Synchronisation works by starting a scan at an offset from an integer number of seconds in Posix time. This requires all robots to have a shared global clock, which can be obtained by syncing time using NTP, as explained [here](https://www.dyclassroom.com/reference-server/how-to-sync-linux-server-time-with-ntp-network-time-protocol-server).
