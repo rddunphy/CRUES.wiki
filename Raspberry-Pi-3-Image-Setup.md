@@ -66,10 +66,9 @@ iface wlan0 inet static
 
 ### Software installation and update
 
-Install the following apt packages:
+Deploy the CRUES packages to the RPi using the `crues_deploy` script.
 
-* `rpl`
-* `tmux`
+Execute the `install.sh` script in the RPis home directory in order to install dependencies from Apt and Pip.
 
 Finally, update all installed software with: 
 
