@@ -1,16 +1,19 @@
 This page contains information on setting up Raspberry Pi software and connecting to the Pis.
+See [[Raspberry Pi 3 Image Setup]] for instructions on creating the base image or deploying
+the image to and SD card.
 
 
 # Connecting to Rasberry Pis
 
 ## Login details
 
-Username `pi`, password `dapamaka`.
+Username `crues`, password `dapamaka`.
 
 
 ## Connect to Pi via SSH
 
-Connect to the same WiFi network as the Pi. For the ad-hoc network, use SSID="MYNETWORK".
+Connect to the same WiFi network as the Pi. For the ad-hoc network, use SSID="CruesNet", and use
+a static IP address not used by any of the robots (such as 192.168.1.1).
 
 [Creating an ad-hoc network on the laptop](https://help.ubuntu.com/community/WifiDocs/Adhoc)
 
@@ -18,7 +21,7 @@ Connect to the same WiFi network as the Pi. For the ad-hoc network, use SSID="MY
 
 Then run in console:
 
-`ssh pi@192.168.1.3` for blinky, substitute last digit with 2 for inky, 4 for clyde. (1 for andrew's laptop on WANET, 5 for David's laptop on WANET).
+`ssh -X pi@192.168.1.2` for blinky, substitute last digit with 3 for inky, 4 for clyde.
 
 Files can be copied with:
 
@@ -26,14 +29,9 @@ Files can be copied with:
 
 Add `-r` to copy directories.
 
-
-## Connect using WiFi hotspot
-
-RPis are configured to automatically connect to WiFi network named `CruesNet` with password `dapamaka`, so if there's a problem with the WANET, you can create a hotspot with those details. Then SSH as usual. (Check hotspot for the allocated IP address.)
-
 ## Re-enable Network Manager
 
-To re-enable the network manager, open <code>sudo nano /etc/NetworkManager/NetworkManager.conf</code> and change the managed line to true. Save and then run <code>sudo service network-manager restart</code> to re-enable the network manager.
+To re-enable the network manager, open `sudo nano /etc/NetworkManager/NetworkManager.conf` and set managed to `true`. Save and then run `sudo service network-manager restart` to re-enable the network manager. This will allow the RPi to connect to Eduroam.
 
 ## Connect to Pi with USB/TTL cable
 
@@ -46,19 +44,6 @@ This is a backup option for when connecting via SSH isn't possible, e.g. because
 `sudo apt install screen`
 
 Finally, hit enter to reach login.
-
-
-# OS
-
-RPis are running on Raspbian Stretch Lite. A disk image with Raspbian and ROS preinstalled is available and can be flashed onto an SD card using the following command:
-
-`dd if=path/to/image.img of=/dev/SDCARD bs=4M status=progress`
-
-Replace `SDCARD` by the device name, which can be found by comparing the contents of `/dev/` before and after inserting the card. May require `sudo`. `bs=4M` sets the block size, which should speed up the process, but the command will still take around 10 minutes to run. CAREFUL with these commands, as `dd` can easily overwrite your hard drive if you enter the wrong paths.
-
-To create a backup image of an SD card: 
-
-`dd if=/dev/SDCARD of=path/to/image.img bs=4M status=progress`
 
 
 # Hostnames
